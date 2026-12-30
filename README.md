@@ -1,16 +1,32 @@
-## Hi there 👋
+<h1 align="center">Keshika Pathirana</h1>
+<p align="center"><b>Computer Science Undergraduate at SLIIT</b></p>
 
-<!--
-**keshika-pathirana/keshika-pathirana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="portrait.gif" width="260" alt="Animated dot portrait of Keshika">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="initials.gif" width="260" alt="Animated KP initials">
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://keshika-pathirana.github.io/keshika-pathirana/"><img src="https://img.shields.io/badge/My-Portfolio-3db8f5" alt="My portfolio"></a>
+  <img src="https://img.shields.io/badge/Open_to-Internships-d63384" alt="Open to internships">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👋 About me
+
+I'm a Computer Science undergraduate at SLIIT with a strong passion for solving real-world problems through technology. I enjoy exploring areas like software development, AI, UI/UX design and algorithms.
+
+**Interested in:**
+
+- AI & Machine Learning
+- Software Development
+- Full-stack Development
+- UI/UX Design
+- Backend Development
+- Software Testing
+
+**Currently working on:**
+
+- Exploring new technologies and building practical applications.
